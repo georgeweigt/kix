@@ -1,2 +1,0 @@
-cd /aztec/src/system/phlib
-xls

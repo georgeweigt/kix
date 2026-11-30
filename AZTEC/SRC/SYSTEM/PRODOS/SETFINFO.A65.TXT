@@ -1,5 +1,0 @@
-;:ts=8
-	public	setfinfo_
-setfinfo_
-	jmp	_setfinfo_
-	public	_setfinfo_

@@ -1,2 +1,0 @@
-cd /aztec/src/extras
-xls
