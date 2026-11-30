@@ -1,16 +1,18 @@
 Instructions for use with Virtual II
 
-1. Start a virtual Apple IIe.
+1. Unzip KIX.zip
 
-2. Click the Setup icon and put a SCSI card in Slot 7.
+2. Start a virtual Apple IIe.
 
-3. Add an OmniDisk to the SCSI card.
+3. Click the Setup icon and put a SCSI card in Slot 7.
 
-4. Click the Restart button.
+4. Add an OmniDisk to the SCSI card.
 
-5. Drag folder `KIX` or `AZTEC` to OmniDisk.
+5. Click the Restart button.
 
-6. Click the Boot icon.
+6. Drag folder KIX to OmniDisk.
+
+7. Click the Boot icon.
 
 #
 
