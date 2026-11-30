@@ -1,3 +1,0 @@
-
-usage: mvvol sourcevolume targetvolume
-

@@ -1,3 +1,0 @@
-   STRING5      = ARRAY [1..5] OF CHAR;
-   STRING6      = ARRAY [1..6] OF CHAR;
-   STRING20     = ARRAY [1..20] OF CHAR;
